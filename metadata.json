@@ -1,0 +1,6 @@
+{
+  "name": "SiMAKAN",
+  "description": "Aplikasi pemesanan restoran mobile-first SiMAKAN untuk pelanggan Dine-In dan Delivery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
